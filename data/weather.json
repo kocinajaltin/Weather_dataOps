@@ -8,29 +8,29 @@
       "id": 804,
       "main": "Clouds",
       "description": "overcast clouds",
-      "icon": "04n"
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 9.75,
-    "feels_like": 8.48,
-    "temp_min": 8.76,
-    "temp_max": 10.3,
+    "temp": 9.2,
+    "feels_like": 8.21,
+    "temp_min": 8.33,
+    "temp_max": 9.76,
     "pressure": 1035,
-    "humidity": 94,
+    "humidity": 93,
     "sea_level": 1035,
     "grnd_level": 1033
   },
-  "visibility": 8000,
+  "visibility": 7000,
   "wind": {
-    "speed": 2.57,
+    "speed": 2.06,
     "deg": 110
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1796430078,
+  "dt": 1796464206,
   "sys": {
     "type": 2,
     "id": 2075535,
@@ -42,5 +42,5 @@
   "id": 2643743,
   "name": "London",
   "cod": 200,
-  "_last_updated_utc": "2026-12-05T00:26:15.050Z"
+  "_last_updated_utc": "2026-12-05T09:59:53.104Z"
 }
