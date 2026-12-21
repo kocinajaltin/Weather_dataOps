@@ -5,32 +5,33 @@
   },
   "weather": [
     {
-      "id": 804,
+      "id": 802,
       "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04n"
+      "description": "scattered clouds",
+      "icon": "03d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 6.76,
-    "feels_like": 4.93,
-    "temp_min": 6.11,
-    "temp_max": 7.38,
-    "pressure": 1008,
-    "humidity": 87,
-    "sea_level": 1008,
-    "grnd_level": 1005
+    "temp": 7.54,
+    "feels_like": 4.35,
+    "temp_min": 6.68,
+    "temp_max": 7.94,
+    "pressure": 1003,
+    "humidity": 84,
+    "sea_level": 1003,
+    "grnd_level": 1001
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.57,
-    "deg": 300
+    "speed": 5.4,
+    "deg": 213,
+    "gust": 9.2
   },
   "clouds": {
-    "all": 100
+    "all": 40
   },
-  "dt": 1797823351,
+  "dt": 1797852003,
   "sys": {
     "type": 2,
     "id": 2075535,
@@ -42,5 +43,5 @@
   "id": 2643743,
   "name": "London",
   "cod": 200,
-  "_last_updated_utc": "2026-12-21T03:25:16.027Z"
+  "_last_updated_utc": "2026-12-21T11:25:03.582Z"
 }
